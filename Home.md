@@ -10,11 +10,11 @@ The goal of this documentation is to build a strong understanding of core JavaSc
 The following topics are documented in this wiki:
 
 * [Variables and Data Types](https://github.com/ritikanag/js-basics/wiki/Variables-and-Data-Types)
-* [Operators] (https://github.com/ritikanag/js-basics/wiki/Operators)
+* [Operators](https://github.com/ritikanag/js-basics/wiki/Operators)
 * [Conditional Statements](https://github.com/ritikanag/js-basics/wiki/Conditional-Statements)
-* Loops (https://github.com/ritikanag/js-basics/wiki/Loops)
-* Functions (https://github.com/ritikanag/js-basics/wiki/Functions)
-* Arrays (https://github.com/ritikanag/js-basics/wiki/Arrays)
-* Strings (https://github.com/ritikanag/js-basics/wiki/Strings)
-* Objects (https://github.com/ritikanag/js-basics/wiki/Objects)
+* [Loops](https://github.com/ritikanag/js-basics/wiki/Loops)
+* [Functions](https://github.com/ritikanag/js-basics/wiki/Functions)
+* [Arrays](https://github.com/ritikanag/js-basics/wiki/Arrays)
+* [Strings](https://github.com/ritikanag/js-basics/wiki/Strings)
+* [Objects](https://github.com/ritikanag/js-basics/wiki/Objects)
 
