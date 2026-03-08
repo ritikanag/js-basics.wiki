@@ -1,0 +1,1 @@
+Conditional statements are used to execute different blocks of code based on specific conditions.
